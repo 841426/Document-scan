@@ -1,0 +1,6 @@
+{
+  "name": "ClearScan",
+  "description": "Fast, 100% offline Android document scanner using ML Kit with auto-capture, instant PDF saving to Downloads/MyScans, and one-tap sharing.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

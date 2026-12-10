@@ -1,0 +1,63 @@
+<resources>
+    <string name="app_name">ClearScan</string>
+    <string name="home_subtitle">100% offline • Saved in Downloads/MyScans</string>
+    <string name="scan_document_button">Scan Document</string>
+    <string name="scan_document_helper">Auto-capture edges • Up to 50 pages • Clean PDF</string>
+    <string name="recent_scans_title">Recent Scans</string>
+    <string name="recent_scans_count_single">1 PDF</string>
+    <string name="recent_scans_count_plural">%1$d PDFs</string>
+    <string name="empty_scans_title">No scans yet</string>
+    <string name="empty_scans_body">Tap “Scan Document” above to capture receipts, forms, letters, or multi-page paperwork into crisp PDFs.</string>
+    <string name="empty_scans_illustration_desc">Illustration of a crisp white document framed by scanner corner brackets</string>
+
+    <string name="action_share">Share</string>
+    <string name="action_share_pdf">Share PDF</string>
+    <string name="action_open_pdf">Open PDF</string>
+    <string name="action_open_external">Open With…</string>
+    <string name="action_rename">Rename</string>
+    <string name="action_delete">Delete</string>
+    <string name="action_scan_another">Scan Another Document</string>
+    <string name="action_back_home">Back to Recent Scans</string>
+    <string name="action_cancel">Cancel</string>
+    <string name="action_save">Save Name</string>
+    <string name="action_confirm_delete">Delete PDF</string>
+    <string name="action_back">Back</string>
+
+    <string name="confirmation_title">Scan Saved!</string>
+    <string name="confirmation_saved_folder">Saved in Downloads/MyScans</string>
+    <string name="confirmation_ready_hint">Ready to send on WhatsApp, Gmail, or view right away.</string>
+    <string name="page_count_single">1 page</string>
+    <string name="page_count_plural">%1$d pages</string>
+    <string name="viewer_page_indicator">Page %1$d of %2$d</string>
+
+    <string name="rename_dialog_title">Rename PDF</string>
+    <string name="rename_dialog_label">Document name</string>
+    <string name="rename_dialog_hint">The .pdf extension is added automatically.</string>
+    <string name="rename_dialog_empty_error">Please enter a file name.</string>
+
+    <string name="delete_dialog_title">Delete this scan?</string>
+    <string name="delete_dialog_body">“%1$s” will be permanently removed from your phone’s Downloads/MyScans folder.</string>
+
+    <string name="saving_scan_message">Saving your PDF to Downloads/MyScans…</string>
+    <string name="scanner_launching_message">Opening scanner…</string>
+    <string name="share_chooser_title">Share PDF via</string>
+    <string name="open_chooser_title">Open PDF with</string>
+    <string name="no_external_pdf_app">No external PDF app found on this device.</string>
+    <string name="error_scanner_unavailable">Could not start the document scanner. Make sure Google Play services is up to date on this device.</string>
+    <string name="error_save_failed">Could not save the scanned PDF. Please try scanning again.</string>
+    <string name="error_share_failed">Could not prepare this PDF for sharing.</string>
+    <string name="error_rename_failed">Could not rename this PDF. Try a simpler name.</string>
+    <string name="error_delete_failed">Could not delete this PDF.</string>
+    <string name="error_pdf_load_failed">Could not render this PDF file. It may have been moved or removed externally.</string>
+    <string name="toast_renamed">Renamed to %1$s</string>
+    <string name="toast_deleted">Scan deleted</string>
+    <string name="storage_permission_rationale">Allow storage access to save scanned PDFs directly into your public Downloads/MyScans folder.</string>
+
+    <string name="cd_document_preview">First page preview of %1$s</string>
+    <string name="cd_pdf_page">Page %1$d of %2$s</string>
+    <string name="cd_scan_icon">Document scanner camera</string>
+    <string name="cd_saved_check">Scan saved successfully</string>
+    <string name="cd_offline_badge">Works 100% offline</string>
+    <string name="cd_creator_signature">Created by AdiDevloper</string>
+    <string name="cd_app_logo">ClearScan logo</string>
+</resources>
